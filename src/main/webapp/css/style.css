@@ -1,0 +1,17 @@
+.star-button {
+    color: #b7791f;
+    cursor: pointer;
+}
+
+.favorite-button {
+    color: #6c757d;
+    cursor: pointer;
+}
+
+.favorite-button.is-favorite {
+    color: #c65c43;
+}
+
+.weekly-menu-table {
+    min-width: 70rem;
+}
