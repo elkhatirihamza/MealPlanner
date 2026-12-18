@@ -95,7 +95,7 @@ function addIngredientRow(ingredient) {
 
     removeButton.addEventListener("click", function () {
         row.removed = true;
-        rowElement.hidden = true;
+        rowElement.remove();
     });
 }
 
